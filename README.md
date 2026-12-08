@@ -14,7 +14,7 @@ Applications web et mobiles, du schéma de données à la mise en production.
 <sub>🇫🇷 [Français](#-français) · 🇬🇧 [English](#-english)</sub>
 
 [![Email](https://img.shields.io/badge/abd--ellah.hioun.pro%40laplateforme.io-0d1117?style=flat-square&logo=maildotru&logoColor=white)](mailto:abd-ellah.hioun.pro@laplateforme.io)
-[![CV](https://img.shields.io/badge/CV-version%20web-0d1117?style=flat-square&logo=html5&logoColor=white)](https://github.com/abdellahhioun/cv-abdellah-hioun)
+[![CV](https://img.shields.io/badge/CV-version%20web-0d1117?style=flat-square&logo=html5&logoColor=white)](https://abdellahhioun.github.io/cv-abdellah-hioun/)
 [![GitHub](https://img.shields.io/badge/abdellahhioun-0d1117?style=flat-square&logo=github&logoColor=white)](https://github.com/abdellahhioun)
 
 </div>
@@ -175,6 +175,6 @@ Real client applications, in a team, with branches, code review and CI.
 
 <div align="center">
 
-[abd-ellah.hioun.pro@laplateforme.io](mailto:abd-ellah.hioun.pro@laplateforme.io) · [CV](https://github.com/abdellahhioun/cv-abdellah-hioun)
+[abd-ellah.hioun.pro@laplateforme.io](mailto:abd-ellah.hioun.pro@laplateforme.io) · [CV](https://abdellahhioun.github.io/cv-abdellah-hioun/)
 
 </div>
