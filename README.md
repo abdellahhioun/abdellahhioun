@@ -78,6 +78,7 @@ Formé à **La Plateforme** (Marseille), je travaille sur l'ensemble de la chaî
 | --- | --- | --- |
 | [**Constellation**](https://github.com/abdellahhioun/constellation) | Suivi d'habitudes local-first : chaque habitude est une étoile, une série la fait briller. Aucune donnée ne quitte la machine. | React 19 · TypeScript · Tailwind 4 · Fastify 5 · SQLite |
 | [**StudySprint**](https://github.com/abdellahhioun/studysprint) | Planificateur d'études : devoirs, matières, échéances, progression, avec une carte météo locale. API et UI testées. | React 19 · Vite · Express 5 · SQLite · Vitest |
+| [**Nocturne**](https://github.com/abdellahhioun/roleplay-app) | Application de roleplay avec personnages : moteur de chat, authentification JWT, modération, LLM local (Ollama) ou cloud. | React 19 · TypeScript · Hono 4 · SQLite / PostgreSQL |
 | **Aether** <sub>privé</sub> | Espace de travail IA natif macOS / Windows, sans compte ni cloud. | Tauri v2 · React · Rust |
 | **Immo DZ** <sub>privé</sub> | Marketplace immobilière mobile pour l'Algérie : location, vente, locaux professionnels. Pipeline CI/CD en place. | React Native · Expo · TypeScript |
 | [**TaskForge**](https://github.com/ArthurDescourvieres/TaskForge) | Helpdesk interne : tickets d'incidents, rôles utilisateur / technicien / admin, métriques Prometheus. Projet d'équipe. | React · NestJS · Prisma · PostgreSQL · JWT |
@@ -155,6 +156,7 @@ Trained at **La Plateforme** (Marseille). I work across the whole chain: data mo
 | --- | --- | --- |
 | [**Constellation**](https://github.com/abdellahhioun/constellation) | Local-first habit tracker: every habit is a star, a streak makes it burn brighter. No data ever leaves the machine. | React 19 · TypeScript · Tailwind 4 · Fastify 5 · SQLite |
 | [**StudySprint**](https://github.com/abdellahhioun/studysprint) | Study planner: assignments, subjects, deadlines, progress, with a local weather card. Tested API and UI. | React 19 · Vite · Express 5 · SQLite · Vitest |
+| [**Nocturne**](https://github.com/abdellahhioun/roleplay-app) | Character roleplay app: chat engine, JWT auth, moderation, local or cloud LLM. | React 19 · TypeScript · Hono 4 · SQLite / PostgreSQL |
 | **Aether** <sub>private</sub> | Native AI workspace for macOS / Windows, with no account and no cloud. | Tauri v2 · React · Rust |
 | **Immo DZ** <sub>private</sub> | Mobile real-estate marketplace for Algeria: rentals, sales, commercial space. CI/CD pipeline in place. | React Native · Expo · TypeScript |
 | [**TaskForge**](https://github.com/ArthurDescourvieres/TaskForge) | Internal helpdesk: incident tickets, user / technician / admin roles, Prometheus metrics. Team project. | React · NestJS · Prisma · PostgreSQL · JWT |
